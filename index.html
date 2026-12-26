@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEPT — A Film in Chapters | Loop &amp; Lumen Pictures</title>
+<meta name="description" content="A cinematic story site built around original film footage: a lighthouse keeper, a locked door, and the light he kept for three years.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="nav">
+  <a class="brand" href="#top">LOOP&nbsp;&amp;&nbsp;LUMEN</a>
+  <nav>
+    <a href="#film">The Film</a>
+    <a href="#chapters">Chapters</a>
+    <a href="#second">Second Story</a>
+    <a href="#screening" class="nav-cta">Book a Screening</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO : original footage, full frame -->
+  <section class="hero" id="film">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto"
+           poster="media/hero-lighthouse.jpg" aria-label="Film still: the keeper in the rain before the lighthouse">
+      <source src="media/hero-lighthouse.mp4" type="video/mp4">
+    </video>
+    <div class="hero-shade"></div>
+    <div class="bar bar-top"></div><div class="bar bar-bottom"></div>
+    <div class="hero-copy">
+      <p class="kicker rv">An original short film · shot on the cold coast</p>
+      <h1 class="title" aria-label="Kept">
+        <span>K</span><span>E</span><span>P</span><span>T</span>
+      </h1>
+      <p class="lede rv">He hadn't opened that door in three years.<br>
+      Tonight, the light decides for him.</p>
+      <div class="hero-actions rv">
+        <a class="btn btn-solid" href="#chapters">Watch the chapters</a>
+        <a class="btn btn-ghost" href="#screening">Host a screening</a>
+      </div>
+    </div>
+    <p class="hero-meta">18 min · Drama · English subtitles</p>
+    <a class="scroll-cue" href="#scrub" aria-label="Scroll to begin"><span></span>Scroll — the film moves with you</a>
+  </section>
+
+  <!-- SCROLL-SCRUBBED SCENE : the visitor drives the footage -->
+  <section class="scrub" id="scrub">
+    <div class="scrub-sticky">
+      <video id="scrubVideo" muted playsinline preload="auto" poster="media/radio-room.jpg"
+             aria-label="Film scene: the radio room, scrubbed by scrolling">
+        <source src="media/radio-room.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade soft"></div>
+      <div class="scrub-head">
+        <p class="kicker">Scene one — you hold the reel</p>
+        <p class="timecode">TC <span id="tc">00:00:00</span></p>
+      </div>
+      <div class="beats">
+        <p class="beat is-on">The radio had been silent for three winters.</p>
+        <p class="beat">Then, at 2:14 a.m., somebody said his name.</p>
+        <p class="beat">“Open it — or they die listening to you decide.”</p>
+      </div>
+      <div class="scrub-rail" aria-hidden="true"><span id="scrubFill"></span></div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section class="chapters" id="chapters">
+    <div class="section-head">
+      <p class="kicker rv">The film, in four chapters</p>
+      <h2 class="rv">Every frame was made<br>for this page.</h2>
+      <p class="section-sub rv">No stock. No placeholders. Each chapter below is a living
+      piece of the film itself — hover, or simply stay a moment, and it plays.</p>
+    </div>
+
+    <div class="chapter-grid">
+      <article class="chapter rv">
+        <div class="chapter-media">
+          <video muted loop playsinline preload="none" poster="media/locked-door.jpg" data-play>
+            <source src="media/locked-door.mp4" type="video/mp4"></video>
+          <span class="chapter-no">01</span>
+        </div>
+        <h3>The Locked Door</h3>
+        <p>Three years of a room he swore he would never walk back into.</p>
+        <p class="chapter-time">0:00 – 4:30</p>
+      </article>
+
+      <article class="chapter rv">
+        <div class="chapter-media">
+          <video muted loop playsinline preload="none" poster="media/harbor-keeper.jpg" data-play>
+            <source src="media/harbor-keeper.mp4" type="video/mp4"></video>
+          <span class="chapter-no">02</span>
+        </div>
+        <h3>The Old Keeper</h3>
+        <p>“A light you keep because you are afraid is just a fire in a cage.”</p>
+        <p class="chapter-time">4:30 – 9:00</p>
+      </article>
+
+      <article class="chapter rv">
+        <div class="chapter-media">
+          <video muted loop playsinline preload="none" poster="media/map-room.jpg" data-play>
+            <source src="media/map-room.mp4" type="video/mp4"></video>
+          <span class="chapter-no">03</span>
+        </div>
+        <h3>The Promise</h3>
+        <p>He promised her he would never need anyone again. The sea disagreed.</p>
+        <p class="chapter-time">9:00 – 13:45</p>
+      </article>
+
+      <article class="chapter rv">
+        <div class="chapter-media">
+          <video muted loop playsinline preload="none" poster="media/firelight.jpg" data-play>
+            <source src="media/firelight.mp4" type="video/mp4"></video>
+          <span class="chapter-no">04</span>
+        </div>
+        <h3>Firelight</h3>
+        <p>What the storm brought in, the fire has to answer for.</p>
+        <p class="chapter-time">13:45 – 18:17</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PARALLAX INTERLUDE -->
+  <section class="interlude">
+    <img src="media/hero-lighthouse.jpg" alt="The keeper before the lighthouse in the rain" data-parallax="0.18">
+    <blockquote class="rv">
+      “A promise made by a drowning man is not a vow.<br>
+      It is a cry for help that got old.”
+      <cite>— Mara, chapter three</cite>
+    </blockquote>
+  </section>
+
+  <!-- SECOND STORY -->
+  <section class="second" id="second">
+    <div class="second-copy">
+      <p class="kicker rv">Also from the studio</p>
+      <h2 class="rv">Ross &amp; Lyla</h2>
+      <p class="rv">He sold the television to pay the rent. She said,
+      “We need the rent more than we need a TV.” A small film about
+      what love does on the hard days — the warm counterweight to
+      the cold coast.</p>
+      <ul class="facts rv">
+        <li><strong data-count="10">0</strong><span>minutes, one sitting</span></li>
+        <li><strong data-count="2">0</strong><span>actors, one kitchen</span></li>
+        <li><strong data-count="1">0</strong><span>television, sold</span></li>
+      </ul>
+      <a class="btn btn-dark rv" href="#screening">Screen both films</a>
+    </div>
+    <div class="second-media">
+      <figure class="shot shot-a rv">
+        <video muted loop playsinline preload="none" poster="media/kitchen-table.jpg" data-play>
+          <source src="media/kitchen-table.mp4" type="video/mp4"></video>
+        <figcaption>The kitchen table, where the bills live.</figcaption>
+      </figure>
+      <figure class="shot shot-b rv">
+        <video muted loop playsinline preload="none" poster="media/first-morning.jpg" data-play>
+          <source src="media/first-morning.mp4" type="video/mp4"></video>
+        <figcaption>The first morning of the rest of it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Original footage</span><i>✦</i><span>Scroll-driven scenes</span><i>✦</i>
+      <span>Human craft</span><i>✦</i><span>Full source included</span><i>✦</i>
+      <span>Original footage</span><i>✦</i><span>Scroll-driven scenes</span><i>✦</i>
+      <span>Human craft</span><i>✦</i><span>Full source included</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- SCREENING / CTA -->
+  <section class="screening" id="screening">
+    <div class="screening-inner">
+      <p class="kicker rv">Festivals · schools · living rooms</p>
+      <h2 class="rv">Bring the light<br>to your room.</h2>
+      <p class="rv">Tell us where the screening is and we will send the film,
+      the poster pack, and a one-page discussion guide.</p>
+      <form id="screenForm" class="rv" novalidate>
+        <label>Your name <input name="name" required autocomplete="name" placeholder="June Parker"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email" placeholder="june@example.com"></label>
+        <label>City <input name="city" autocomplete="address-level2" placeholder="Minneapolis"></label>
+        <button class="btn btn-solid" type="submit">Request the screening pack</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+    <img class="screening-bg" src="media/firelight.jpg" alt="" data-parallax="0.12">
+  </section>
+</main>
+
+<footer>
+  <p>LOOP &amp; LUMEN PICTURES</p>
+  <p class="foot-small">Kept · Ross &amp; Lyla — original films. Template footage included with full source.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
